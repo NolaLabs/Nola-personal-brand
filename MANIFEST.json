@@ -1,0 +1,194 @@
+[
+  {
+    "path": ".env.example",
+    "bytes": 677
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 124
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 4234
+  },
+  {
+    "path": "CODEX_START_HERE.md",
+    "bytes": 2224
+  },
+  {
+    "path": "README.md",
+    "bytes": 2948
+  },
+  {
+    "path": "config/brand.yaml",
+    "bytes": 1168
+  },
+  {
+    "path": "config/channels.yaml",
+    "bytes": 676
+  },
+  {
+    "path": "config/metrics.yaml",
+    "bytes": 777
+  },
+  {
+    "path": "config/workflow.yaml",
+    "bytes": 625
+  },
+  {
+    "path": "content/.gitkeep",
+    "bytes": 0
+  },
+  {
+    "path": "data/content_backlog.csv",
+    "bytes": 7725
+  },
+  {
+    "path": "data/experiments.csv",
+    "bytes": 967
+  },
+  {
+    "path": "data/metrics_baseline.csv",
+    "bytes": 191
+  },
+  {
+    "path": "data/pending_assets.csv",
+    "bytes": 1042
+  },
+  {
+    "path": "docs/01_strategy.md",
+    "bytes": 4107
+  },
+  {
+    "path": "docs/02_voice_and_claims.md",
+    "bytes": 2679
+  },
+  {
+    "path": "docs/03_channel_playbooks.md",
+    "bytes": 3619
+  },
+  {
+    "path": "docs/04_90_day_plan.md",
+    "bytes": 3293
+  },
+  {
+    "path": "docs/05_weekly_operating_system.md",
+    "bytes": 1702
+  },
+  {
+    "path": "docs/06_content_engine.md",
+    "bytes": 1791
+  },
+  {
+    "path": "docs/07_architecture.md",
+    "bytes": 2454
+  },
+  {
+    "path": "docs/08_security_and_confidentiality.md",
+    "bytes": 1670
+  },
+  {
+    "path": "docs/09_profile_and_site_copy.md",
+    "bytes": 2641
+  },
+  {
+    "path": "docs/10_pending_assets.md",
+    "bytes": 1595
+  },
+  {
+    "path": "docs/11_first_two_weeks.md",
+    "bytes": 2577
+  },
+  {
+    "path": "make/scenarios.md",
+    "bytes": 1018
+  },
+  {
+    "path": "notion/database_spec.md",
+    "bytes": 1217
+  },
+  {
+    "path": "prompts/carousel.md",
+    "bytes": 387
+  },
+  {
+    "path": "prompts/idea_miner.md",
+    "bytes": 891
+  },
+  {
+    "path": "prompts/linkedin_post.md",
+    "bytes": 558
+  },
+  {
+    "path": "prompts/quality_gate.md",
+    "bytes": 625
+  },
+  {
+    "path": "prompts/reel_script.md",
+    "bytes": 594
+  },
+  {
+    "path": "prompts/substack.md",
+    "bytes": 456
+  },
+  {
+    "path": "prompts/weekly_review.md",
+    "bytes": 534
+  },
+  {
+    "path": "schemas/content_item.schema.json",
+    "bytes": 2302
+  },
+  {
+    "path": "schemas/evidence.schema.json",
+    "bytes": 1345
+  },
+  {
+    "path": "schemas/experiment.schema.json",
+    "bytes": 894
+  },
+  {
+    "path": "supabase/migrations/0001_initial.sql",
+    "bytes": 6280
+  },
+  {
+    "path": "tasks/00_bootstrap.md",
+    "bytes": 554
+  },
+  {
+    "path": "tasks/01_database.md",
+    "bytes": 318
+  },
+  {
+    "path": "tasks/02_editorial_api.md",
+    "bytes": 480
+  },
+  {
+    "path": "tasks/03_notion_sync.md",
+    "bytes": 370
+  },
+  {
+    "path": "tasks/04_dashboard.md",
+    "bytes": 388
+  },
+  {
+    "path": "tasks/05_generation_pipeline.md",
+    "bytes": 337
+  },
+  {
+    "path": "tasks/06_make_webhooks.md",
+    "bytes": 345
+  },
+  {
+    "path": "tasks/07_platform_publishers.md",
+    "bytes": 508
+  },
+  {
+    "path": "tasks/08_analytics.md",
+    "bytes": 273
+  },
+  {
+    "path": "tasks/09_security_review.md",
+    "bytes": 311
+  }
+]

@@ -1,0 +1,29 @@
+channels:
+  instagram:
+    priority: 1
+    purpose: "crecimiento y cercanía"
+    cadence:
+      reels_per_week: 2
+      carousels_per_week: 1
+      story_days_per_week: 4
+    active_account: "mateo_gaviria98"
+    company_account_active: false
+  linkedin:
+    priority: 2
+    purpose: "autoridad B2B"
+    cadence:
+      posts_per_week: 3
+      documents_per_week: 1
+  substack:
+    priority: 3
+    purpose: "profundidad y audiencia propia"
+    cadence:
+      editions_per_month: 2
+      notes_per_week: 2
+    publication_mode: "manual_approved"
+publishing:
+  dry_run_default: true
+  approval_required: true
+  auto_comments: false
+  auto_dms: false
+  browser_automation: false

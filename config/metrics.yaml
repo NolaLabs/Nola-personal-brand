@@ -1,0 +1,40 @@
+metrics:
+  instagram:
+    north_star:
+      - follower_count
+      - net_new_followers
+    leading:
+      - reach
+      - non_follower_reach
+      - profile_visits
+      - follows_from_content
+      - profile_visit_to_follow_rate
+      - shares
+      - saves
+      - comments
+      - average_watch_time
+      - completion_rate
+      - story_replies
+  linkedin:
+    - follower_count
+    - impressions
+    - profile_views
+    - reactions
+    - comments
+    - reposts
+    - clicks
+  substack:
+    - subscriber_count
+    - net_new_subscribers
+    - views
+    - open_rate
+    - click_rate
+    - restacks
+    - comments
+  operations:
+    - weekly_hours
+    - idea_to_publish_hours
+    - approval_revisions
+    - repurpose_ratio
+    - experiments_closed
+    - content_items_published

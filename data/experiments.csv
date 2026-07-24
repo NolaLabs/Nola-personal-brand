@@ -1,0 +1,7 @@
+id,name,hypothesis,variable,control,variant,primary_metric,status
+E001,Formato de grabación,Los puntos clave producirán una voz más natural sin reducir claridad,script_style,guion completo,puntos clave,retención y revisiones,planned
+E002,Tipo de Reel,Las historias reales generarán más compartidos que la opinión abstracta,reel_type,opinión,historia,compartidos por alcance,planned
+E003,Hook,Una afirmación contrarian específica superará una pregunta general,hook_type,pregunta,afirmación,retención inicial,planned
+E004,Duración,Reels de 35-50 segundos equilibrarán claridad y retención,duration,20-30s,35-50s,completion_rate,planned
+E005,CTA,Una pregunta operativa generará más comentarios útiles que pedir 'qué opinas',cta,genérico,operativo,comentarios cualificados,planned
+E006,Carrusel,Un marco diagnóstico generará más guardados que una lista de herramientas,carousel_angle,herramientas,diagnóstico,guardados por alcance,planned

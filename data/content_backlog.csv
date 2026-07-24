@@ -1,0 +1,51 @@
+id,idea,pillar,suggested_format,platforms,priority,angle
+C001,Tu empresa no tiene un problema de IA; tiene un problema de datos,data_first,reel,"instagram,linkedin",alta,Datos desordenados y procesos ambiguos no se corrigen con un modelo.
+C002,5 señales de que usas IA como un chat y no como un sistema,ai_outside_chat,carousel,"instagram,linkedin",alta,Marco guardable para diagnosticar adopción superficial.
+C003,Fui tan rápido que el cliente detuvo el proyecto,implementation_learning,reel,"instagram,linkedin,substack",alta,La velocidad técnica superó la velocidad cultural.
+C004,No todo proceso necesita IA,ai_outside_chat,reel,"instagram,linkedin",alta,Cuándo una regla o rediseño de proceso es mejor.
+C005,De idea a piloto operativo en menos de dos semanas,ai_outside_chat,carousel,"instagram,linkedin,substack",alta,Orden de un piloto con usuarios y datos reales.
+C006,El error con Claude que fragmentó mi trabajo,building_nola,reel,"instagram,linkedin",alta,La herramienta no era el límite; la arquitectura sí.
+C007,Acceso a ChatGPT no es adopción de IA,ai_outside_chat,text,"linkedin,instagram",alta,"Diferenciar acceso, uso, hábito, sistema y resultado."
+C008,El resultado final no lo da la IA,ai_outside_chat,reel,"instagram,linkedin",alta,"Lo produce la combinación de datos, reglas, personas y medición."
+C009,"Antes de automatizar, pregunta quién toma la decisión",data_first,carousel,"instagram,linkedin",media,Empezar por decisión y usuario.
+C010,La falsa ilusión de entender IA,data_first,newsletter,"substack,linkedin",alta,"Usar una interfaz crea familiaridad, no capacidad operativa."
+C011,Qué es un champion interno y por qué importa,implementation_learning,carousel,"instagram,linkedin",media,Adopción sostenida necesita dueño interno.
+C012,Una demo perfecta puede ser una mala señal,implementation_learning,reel,"instagram,linkedin",media,"Si no usa datos y usuarios reales, no valida operación."
+C013,"Automatización, analítica e IA no son lo mismo",ai_outside_chat,carousel,"instagram,linkedin",alta,Mapa para elegir la tecnología correcta.
+C014,Cómo saber si un caso de uso merece un piloto,ai_outside_chat,carousel,"instagram,linkedin",alta,"Criterios de valor, datos, riesgo y aprendizaje."
+C015,La adopción de IA es cambio de comportamiento,implementation_learning,reel,"instagram,linkedin,substack",alta,El reto no termina cuando el sistema funciona.
+C016,Por qué un tablero no sirve si no cambia una reunión,data_first,reel,"instagram,linkedin",alta,Analítica debe entrar en un ritual de decisión.
+C017,Tres síntomas de un proceso sin dueño,data_first,carousel,"instagram,linkedin",media,"Nadie mantiene contexto, excepciones ni métrica."
+C018,El costo invisible de copiar y pegar entre herramientas,ai_outside_chat,reel,"instagram,linkedin",media,"Fricción, errores y pérdida de contexto."
+C019,Qué mantener después de lanzar un sistema de IA,building_nola,carousel,"instagram,linkedin",media,"Modelos, prompts, fuentes, permisos, métricas y usuarios cambian."
+C020,Por qué existe Operación 365,building_nola,text,"linkedin,substack",media,Los sistemas necesitan operación y evolución continua.
+C021,"El orden correcto: problema, datos, proceso, modelo, adopción, métrica",data_first,carousel,"instagram,linkedin,substack",alta,Marco central de la marca.
+C022,Cuándo cerrar un piloto aunque técnicamente funcione,implementation_learning,reel,"instagram,linkedin",media,"Valor insuficiente, mala adopción o riesgo alto."
+C023,Qué aprendí trabajando con empresas tradicionales,implementation_learning,newsletter,"substack,linkedin",alta,"Ritmo, confianza y lenguaje importan."
+C024,La IA amplifica procesos mediocres,data_first,reel,"instagram,linkedin",alta,No sustituye diseño operativo.
+C025,Qué significa realmente ser data-driven,data_first,carousel,"instagram,linkedin",alta,Decidir con datos no es tener dashboards.
+C026,Un sistema puede ser simple y seguir siendo IA aplicada,ai_outside_chat,reel,"instagram,linkedin",media,Evitar complejidad innecesaria.
+C027,Cómo explicar IA a un equipo sin volverlo técnico,implementation_learning,carousel,"instagram,linkedin",media,"Hablar de tareas, decisiones y excepciones."
+C028,La primera métrica que debe tener un piloto,data_first,reel,"instagram,linkedin",media,Definir la conducta o resultado antes de construir.
+C029,Construir en público sin revelar a tus clientes,building_nola,text,"linkedin,substack",media,"Aprendizajes, rangos, marcos y anonimización."
+C030,Por qué una empresa de 30 a 100 personas puede adoptar más rápido,implementation_learning,carousel,"instagram,linkedin",media,"Menos capas y mayor cercanía a procesos, con riesgos de capacidad."
+C031,Un prompt no reemplaza una fuente de verdad,data_first,reel,"instagram,linkedin",alta,Contexto estructurado antes que magia verbal.
+C032,Herramienta vs. sistema: una comparación visual,ai_outside_chat,carousel,"instagram,linkedin",alta,Herramienta aislada frente a flujo con datos y feedback.
+C033,Lo que reviso antes de conectar una nueva herramienta,building_nola,reel,"instagram,linkedin",media,"Problema, integración, permisos, datos, mantenimiento y salida."
+C034,Cómo manejar el miedo cuando un sistema cambia roles,implementation_learning,newsletter,"substack,linkedin",alta,"Adopción, transparencia y participación."
+C035,Tres formas en que una automatización se rompe,ai_outside_chat,carousel,"instagram,linkedin",media,"Entradas cambian, excepciones crecen, nadie monitorea."
+C036,El tablero que nadie mira no es analítica,data_first,reel,"instagram,linkedin",alta,"Diseñar ritual, alerta y decisión."
+C037,Qué es Protocolo Cardinal,building_nola,carousel,"instagram,linkedin",media,Encontrar el factor de crecimiento y gestionarlo semanalmente.
+C038,Qué haría en mis primeros 10 días adoptando IA,ai_outside_chat,carousel,"instagram,linkedin,substack",alta,Plan práctico.
+C039,El peligro de medir productividad sin calidad,data_first,reel,"instagram,linkedin",media,Velocidad puede ocultar retrabajo.
+C040,No necesitas otro curso de prompts,ai_outside_chat,reel,"instagram,linkedin",alta,"Necesitas contexto, proceso y criterio."
+C041,Una pregunta que evita construir el sistema equivocado,data_first,story,"instagram,linkedin",media,¿Qué decisión cambia si esto funciona?
+C042,Cómo documentar excepciones antes de automatizar,ai_outside_chat,carousel,"instagram,linkedin",media,La excepción define el diseño real.
+C043,La reunión semanal como producto de datos,data_first,newsletter,"substack,linkedin",media,"Diseñar la decisión, no solo el dashboard."
+C044,Lo que un founder debe pedirle a un proveedor de IA,implementation_learning,carousel,"instagram,linkedin",alta,"Datos, seguridad, adopción, métricas y mantenimiento."
+C045,Por qué un MVP de IA debe ser observable,ai_outside_chat,reel,"instagram,linkedin",media,"Registrar inputs, outputs, errores y correcciones."
+C046,Cómo convierto una conversación de cliente en un caso de uso,building_nola,reel,"instagram,linkedin",media,"Tarea, dolor, decisión, datos y métrica."
+C047,La diferencia entre asistencia y autonomía,ai_outside_chat,carousel,"instagram,linkedin",media,Escalar permisos según riesgo.
+C048,Qué no automatizaría en marketing,ai_outside_chat,reel,"instagram,linkedin",alta,"Criterio, relación y decisiones con alto costo de error."
+C049,El costo cultural de sorprender demasiado rápido,implementation_learning,newsletter,"substack,linkedin",alta,Aprendizaje del contrato detenido.
+C050,Mis reglas para usar IA sin aceptar mediocridad,building_nola,carousel,"instagram,linkedin,substack",alta,"Revisar, medir, comparar y mantener criterio."

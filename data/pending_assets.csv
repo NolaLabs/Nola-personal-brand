@@ -1,0 +1,19 @@
+id,asset,priority,status,notes
+P001,GitHub organization and repository URL,high,pending,Needed to connect Codex cloud and PR workflow
+P002,Confirm Instagram professional account status,high,pending,Required for insights and official publishing
+P003,Facebook Page linked to Instagram,high,pending,Required for selected professional workflows
+P004,Visual identity,high,pending,"Minimum profile, carousel and cover system"
+P005,Photo and video bank,medium,pending,10-20 photos plus B-roll
+P006,Commercial presentations,medium,pending,Sanitize before ingestion
+P007,Client proposals,medium,pending,Do not upload raw; extract approved learnings
+P008,Use cases,high,pending,Create anonymized evidence cards
+P009,Notes and audio,medium,pending,Sanitize before processing
+P010,Posts that match voice,high,pending,Voice calibration dataset
+P011,Posts that do not match voice,high,pending,Negative examples
+P012,Testimonials,high,pending,Obtain permission and approved wording
+P013,Quantitative evidence cards,high,pending,At least three
+P014,12-month Nola Labs offer vision,medium,pending,Define the future revenue mix and flagship offer
+P015,Substack subscriber and open-rate baseline,high,pending,Needed for retention and owned-audience metrics
+P016,Instagram and LinkedIn analytics screenshots,high,pending,Needed for reach engagement and profile-conversion baseline
+P017,Nola Labs LinkedIn company page URL,high,pending,Needed for corporate credibility and differentiation
+P018,Nola Labs reserved Instagram handle,medium,pending,Reserve only; do not build a second active content engine in the first 90 days

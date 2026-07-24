@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence",
+  "type": "object",
+  "required": [
+    "id",
+    "claim",
+    "classification",
+    "status",
+    "reidentificationRisk"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "claim": {
+      "type": "string"
+    },
+    "classification": {
+      "enum": [
+        "public",
+        "internal_sanitized",
+        "confidential"
+      ]
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "approved",
+        "revoked"
+      ]
+    },
+    "metricValue": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "metricUnit": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "period": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "limitations": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reidentificationRisk": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "publicUseApproved": {
+      "type": "boolean"
+    },
+    "approvedBy": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "approvedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    }
+  }
+}

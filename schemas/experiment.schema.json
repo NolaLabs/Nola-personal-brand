@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Experiment",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "hypothesis",
+    "primaryMetric",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "name": {
+      "type": "string"
+    },
+    "hypothesis": {
+      "type": "string"
+    },
+    "variable": {
+      "type": "string"
+    },
+    "control": {
+      "type": "string"
+    },
+    "variant": {
+      "type": "string"
+    },
+    "primaryMetric": {
+      "type": "string"
+    },
+    "secondaryMetrics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "enum": [
+        "planned",
+        "running",
+        "completed",
+        "cancelled"
+      ]
+    },
+    "decision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

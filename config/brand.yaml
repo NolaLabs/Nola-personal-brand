@@ -1,0 +1,41 @@
+brand:
+  person: "Mateo Gaviria Santana"
+  role: "CEO y fundador"
+  company: "Nola Labs"
+  public_company_descriptor: "Nola Labs AI"
+  language: "es"
+  timezone: "America/Bogota"
+  thesis: "Datos primero. IA después."
+  promise: "Pasar de usar la IA como un chat a convertirla en sistemas de trabajo que impactan marketing, ventas y ROI."
+  goal:
+    platform: "instagram"
+    baseline_followers: 703
+    target_followers: 5000
+    start_date: "2026-07-27"
+    end_date: "2026-10-25"
+  audience:
+    roles:
+      - "fundadores"
+      - "gerentes de marketing"
+      - "directores comerciales"
+      - "gerentes de innovación"
+      - "emprendedores"
+    company_size:
+      min_employees: 30
+      max_employees: 100
+    sectors:
+      - "consumo masivo"
+      - "importación de materias primas"
+      - "servicios financieros"
+    geography: "global"
+    language: "español"
+  content_mix:
+    operational_ai_and_roi: 50
+    building_in_public: 30
+    simple_technology_education: 20
+  constraints:
+    weekly_hours: 6
+    client_names_public: false
+    client_logos_public: false
+    quantitative_results_require_evidence: true
+    human_approval_required: true

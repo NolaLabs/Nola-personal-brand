@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ContentItem",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "thesis",
+    "pillar",
+    "status",
+    "confidentialityScore",
+    "createdAt"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
+    "thesis": {
+      "type": "string",
+      "minLength": 10
+    },
+    "pillar": {
+      "enum": [
+        "ai_outside_chat",
+        "data_first",
+        "implementation_learning",
+        "building_nola"
+      ]
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "instagram",
+          "linkedin",
+          "substack"
+        ]
+      }
+    },
+    "format": {
+      "enum": [
+        "reel",
+        "carousel",
+        "story",
+        "text",
+        "document",
+        "newsletter",
+        "note"
+      ]
+    },
+    "status": {
+      "enum": [
+        "captured",
+        "enriched",
+        "scored",
+        "selected",
+        "drafted",
+        "in_review",
+        "approved",
+        "scheduled",
+        "published",
+        "measured",
+        "archived",
+        "rejected"
+      ]
+    },
+    "confidentialityScore": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "evidenceIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      }
+    },
+    "experimentId": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uuid"
+    },
+    "approvedBy": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "approvedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "approved",
+              "scheduled",
+              "published",
+              "measured"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "approvedBy",
+          "approvedAt"
+        ]
+      }
+    }
+  ]
+}

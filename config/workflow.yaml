@@ -1,0 +1,35 @@
+workflow:
+  states:
+    - captured
+    - enriched
+    - scored
+    - selected
+    - drafted
+    - in_review
+    - approved
+    - scheduled
+    - published
+    - measured
+    - archived
+    - rejected
+  required_for_approval:
+    - thesis
+    - audience
+    - platform
+    - format
+    - confidentiality_score
+    - fact_check_status
+    - voice_check_status
+  required_for_scheduling:
+    - approved_by
+    - approved_at
+    - final_copy
+    - asset_status
+    - platform_payload
+  blocked_transitions:
+    - from: drafted
+      to: scheduled
+    - from: in_review
+      to: published
+    - from: published
+      to: drafted
